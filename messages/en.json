@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "sustainability": "Sustainability",
+    "investors": "Investors",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "adminLogin": "Admin Login",
+    "logout": "Logout",
+    "dashboard": "Dashboard"
+  },
+  "hero": {
+    "title": "Victoria Tobacco",
+    "subtitle": "Premium Heritage Since 1847",
+    "description": "Crafting excellence through tradition and innovation. A legacy of premium tobacco products for discerning connoisseurs worldwide.",
+    "cta": "Explore Our Collection",
+    "learn": "Learn More"
+  },
+  "pricing": {
+    "title": "Partnership Plans",
+    "subtitle": "Choose the perfect plan for your business",
+    "monthly": "per month",
+    "basic": {
+      "name": "Basic Partner",
+      "price": "$49",
+      "features": [
+        "Access to product catalog",
+        "Basic distributor support",
+        "Monthly market insights",
+        "Standard shipping rates",
+        "Email support"
+      ]
+    },
+    "premium": {
+      "name": "Premium Distributor",
+      "price": "$149",
+      "popular": "Most Popular",
+      "features": [
+        "Priority product access",
+        "Dedicated account manager",
+        "Weekly market analysis",
+        "Premium shipping rates",
+        "24/7 phone support",
+        "Marketing materials"
+      ]
+    },
+    "enterprise": {
+      "name": "Global Enterprise",
+      "price": "$399",
+      "features": [
+        "Exclusive product lines",
+        "Executive account team",
+        "Daily market intelligence",
+        "VIP shipping & logistics",
+        "Concierge support",
+        "Custom marketing campaigns",
+        "Regional exclusivity options",
+        "Annual strategy sessions"
+      ]
+    },
+    "getStarted": "Get Started",
+    "contactSales": "Contact Sales"
+  },
+  "footer": {
+    "description": "Victoria Tobacco is a leading manufacturer of premium tobacco products with a heritage spanning over 175 years.",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookie Policy",
+    "rights": "All rights reserved."
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirmPassword": "Confirm Password",
+    "haveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "welcomeBack": "Welcome Back",
+    "createAccount": "Create Account",
+    "loginDescription": "Sign in to your account",
+    "signupDescription": "Join Victoria Tobacco today"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "subscription": "Your Subscription",
+    "plan": "Plan",
+    "status": "Status",
+    "nextBilling": "Next Billing",
+    "active": "Active",
+    "recentPayments": "Recent Payments",
+    "amount": "Amount",
+    "date": "Date",
+    "noPayments": "No payment history"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "users": "Users",
+    "subscriptions": "Subscriptions",
+    "revenue": "Revenue",
+    "overview": "Overview",
+    "totalUsers": "Total Users",
+    "activeSubscriptions": "Active Subscriptions",
+    "totalRevenue": "Total Revenue",
+    "userManagement": "User Management",
+    "email": "Email",
+    "role": "Role",
+    "createdAt": "Created",
+    "actions": "Actions",
+    "delete": "Delete",
+    "subscriptionList": "All Subscriptions",
+    "user": "User",
+    "plan": "Plan",
+    "status": "Status",
+    "amount": "Amount"
+  }
+}

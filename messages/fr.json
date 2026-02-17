@@ -1,0 +1,122 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À Propos",
+    "products": "Produits",
+    "sustainability": "Durabilité",
+    "investors": "Investisseurs",
+    "pricing": "Tarifs",
+    "contact": "Contact",
+    "adminLogin": "Connexion Admin",
+    "logout": "Déconnexion",
+    "dashboard": "Tableau de Bord"
+  },
+  "hero": {
+    "title": "Victoria Tobacco",
+    "subtitle": "Patrimoine Premium Depuis 1847",
+    "description": "Créer l'excellence à travers la tradition et l'innovation. Un héritage de produits de tabac premium pour les connaisseurs exigeants du monde entier.",
+    "cta": "Explorer Notre Collection",
+    "learn": "En Savoir Plus"
+  },
+  "pricing": {
+    "title": "Plans de Partenariat",
+    "subtitle": "Choisissez le plan parfait pour votre entreprise",
+    "monthly": "par mois",
+    "basic": {
+      "name": "Partenaire Basique",
+      "price": "$49",
+      "features": [
+        "Accès au catalogue de produits",
+        "Support distributeur de base",
+        "Aperçus mensuels du marché",
+        "Tarifs d'expédition standard",
+        "Support par e-mail"
+      ]
+    },
+    "premium": {
+      "name": "Distributeur Premium",
+      "price": "$149",
+      "popular": "Le Plus Populaire",
+      "features": [
+        "Accès prioritaire aux produits",
+        "Gestionnaire de compte dédié",
+        "Analyse hebdomadaire du marché",
+        "Tarifs d'expédition premium",
+        "Support téléphonique 24/7",
+        "Matériel marketing"
+      ]
+    },
+    "enterprise": {
+      "name": "Entreprise Mondiale",
+      "price": "$399",
+      "features": [
+        "Lignes de produits exclusives",
+        "Équipe de compte exécutive",
+        "Intelligence quotidienne du marché",
+        "Expédition et logistique VIP",
+        "Support de conciergerie",
+        "Campagnes marketing personnalisées",
+        "Options d'exclusivité régionale",
+        "Sessions de stratégie annuelles"
+      ]
+    },
+    "getStarted": "Commencer",
+    "contactSales": "Contacter les Ventes"
+  },
+  "footer": {
+    "description": "Victoria Tobacco est un fabricant leader de produits de tabac premium avec un patrimoine de plus de 175 ans.",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "privacy": "Politique de Confidentialité",
+    "terms": "Conditions de Service",
+    "cookies": "Politique de Cookies",
+    "rights": "Tous droits réservés."
+  },
+  "auth": {
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "email": "E-mail",
+    "password": "Mot de Passe",
+    "name": "Nom Complet",
+    "confirmPassword": "Confirmer le Mot de Passe",
+    "haveAccount": "Vous avez déjà un compte?",
+    "noAccount": "Vous n'avez pas de compte?",
+    "welcomeBack": "Bon Retour",
+    "createAccount": "Créer un Compte",
+    "loginDescription": "Connectez-vous à votre compte",
+    "signupDescription": "Rejoignez Victoria Tobacco aujourd'hui"
+  },
+  "dashboard": {
+    "welcome": "Bienvenue",
+    "subscription": "Votre Abonnement",
+    "plan": "Plan",
+    "status": "Statut",
+    "nextBilling": "Prochaine Facturation",
+    "active": "Actif",
+    "recentPayments": "Paiements Récents",
+    "amount": "Montant",
+    "date": "Date",
+    "noPayments": "Pas d'historique de paiement"
+  },
+  "admin": {
+    "title": "Tableau de Bord Admin",
+    "users": "Utilisateurs",
+    "subscriptions": "Abonnements",
+    "revenue": "Revenu",
+    "overview": "Aperçu",
+    "totalUsers": "Total des Utilisateurs",
+    "activeSubscriptions": "Abonnements Actifs",
+    "totalRevenue": "Revenu Total",
+    "userManagement": "Gestion des Utilisateurs",
+    "email": "E-mail",
+    "role": "Rôle",
+    "createdAt": "Créé",
+    "actions": "Actions",
+    "delete": "Supprimer",
+    "subscriptionList": "Tous les Abonnements",
+    "user": "Utilisateur",
+    "plan": "Plan",
+    "status": "Statut",
+    "amount": "Montant"
+  }
+}

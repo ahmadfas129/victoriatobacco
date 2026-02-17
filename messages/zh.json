@@ -1,0 +1,9 @@
+{
+  "nav": {"home": "首页", "about": "关于", "products": "产品", "sustainability": "可持续性", "investors": "投资者", "pricing": "价格", "contact": "联系", "adminLogin": "管理员登录", "logout": "登出", "dashboard": "仪表板"},
+  "hero": {"title": "Victoria Tobacco", "subtitle": "自1847年以来的优质传统", "description": "通过传统和创新打造卓越。", "cta": "探索我们的系列", "learn": "了解更多"},
+  "pricing": {"title": "合作计划", "subtitle": "为您的企业选择完美的计划", "monthly": "每月", "basic": {"name": "基础合作伙伴", "price": "$49", "features": ["访问产品目录", "基础经销商支持", "每月市场洞察", "标准运费", "电子邮件支持"]}, "premium": {"name": "高级经销商", "price": "$149", "popular": "最受欢迎", "features": ["优先访问产品", "专属客户经理", "每周市场分析", "高级运费", "24/7电话支持", "营销材料"]}, "enterprise": {"name": "全球企业", "price": "$399", "features": ["独家产品线", "执行客户团队", "每日市场情报", "VIP运输和物流", "礼宾支持", "定制营销活动", "区域独家选项", "年度战略会议"]}, "getStarted": "开始使用", "contactSales": "联系销售"},
+  "footer": {"description": "Victoria Tobacco是一家领先的优质烟草产品制造商，拥有超过175年的传统。", "company": "公司", "legal": "法律", "privacy": "隐私政策", "terms": "服务条款", "cookies": "Cookie政策", "rights": "版权所有。"},
+  "auth": {"login": "登录", "signup": "注册", "email": "电子邮件", "password": "密码", "name": "全名", "confirmPassword": "确认密码", "haveAccount": "已有账户？", "noAccount": "没有账户？", "welcomeBack": "欢迎回来", "createAccount": "创建账户", "loginDescription": "登录您的账户", "signupDescription": "立即加入Victoria Tobacco"},
+  "dashboard": {"welcome": "欢迎", "subscription": "您的订阅", "plan": "计划", "status": "状态", "nextBilling": "下次计费", "active": "活跃", "recentPayments": "最近的付款", "amount": "金额", "date": "日期", "noPayments": "无付款记录"},
+  "admin": {"title": "管理仪表板", "users": "用户", "subscriptions": "订阅", "revenue": "收入", "overview": "概览", "totalUsers": "总用户数", "activeSubscriptions": "活跃订阅", "totalRevenue": "总收入", "userManagement": "用户管理", "email": "电子邮件", "role": "角色", "createdAt": "创建时间", "actions": "操作", "delete": "删除", "subscriptionList": "所有订阅", "user": "用户", "plan": "计划", "status": "状态", "amount": "金额"}
+}
